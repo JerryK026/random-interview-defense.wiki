@@ -18,4 +18,4 @@
 
 
 ## 릴리즈 노트
-0.0.1 (beta)
+[0.0.1 (beta)](https://github.com/JerryK026/random-interview-defense/wiki/0.0.1(beta)-%ED%8C%A8%EC%B9%98-%EB%85%B8%ED%8A%B8)
