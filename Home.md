@@ -30,5 +30,5 @@
 
 
 ## 패치 노트 with 개발일지
-[0.1.0 (beta)](https://github.com/JerryK026/random-interview-defense/wiki/0.1.0(beta)-%ED%8C%A8%EC%B9%98-%EB%85%B8%ED%8A%B8) 
+[0.1.0 (beta)](https://github.com/JerryK026/random-interview-defense/wiki/0.1.0(beta)-%ED%8C%A8%EC%B9%98-%EB%85%B8%ED%8A%B8)  
 [0.0.1 (beta)](https://github.com/JerryK026/random-interview-defense/wiki/0.0.1(beta)-%ED%8C%A8%EC%B9%98-%EB%85%B8%ED%8A%B8)
