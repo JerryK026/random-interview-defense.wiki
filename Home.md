@@ -1,5 +1,10 @@
 ## 랜면디 wiki에 오신 것을 환영합니다!
 
+## 질문 설명
+- backend : 백엔드 질문을 포함한 알고리즘 / OS / CS / Network / DB 등의 질문을 포함하고 있습니다
+- frontend : 프론트엔드 질문만 모아놓았습니다
+- tip : 책이나, 강의, 개인 경험 등 여러 컨텐츠에서 인상 깊은 내용을 모아 깜빡이 형식으로 제공합니다
+
 ## 면접 질문 리스트
 ### 백엔드
 [Q1. 네트워크 소켓이란 무엇인가요?](https://github.com/JerryK026/random-interview-defense/blob/main/answer/backend/1.txt)  
@@ -10,11 +15,18 @@
 [Q6. 컴퓨터를 막 부팅했을 때, 컴퓨터 성능이 느린 이유는 무엇일까요?](https://github.com/JerryK026/random-interview-defense/blob/main/answer/backend/6.txt)  
 [Q7. 트랜잭션 격리 수준에서 Read Committed와 Repeatable Read 수준의 차이점은 무엇일까요?](https://github.com/JerryK026/random-interview-defense/blob/main/answer/backend/7.txt)  
 [Q8. InnoDB의 경우 Repeatable Read 수준에서도 Phantom Read 현상이 발생하지 않는 이유가 무엇인가요?](https://github.com/JerryK026/random-interview-defense/blob/main/answer/backend/8.txt)  
-[Q9 네트워크를 통해 인터넷으로 데이터를 전송할 때의 흐름을 프로세스부터 설명해 보시겠어요?](https://github.com/JerryK026/random-interview-defense/blob/main/answer/backend/9.txt)  
+[Q9. 네트워크를 통해 인터넷으로 데이터를 전송할 때의 흐름을 프로세스부터 설명해 보시겠어요?](https://github.com/JerryK026/random-interview-defense/blob/main/answer/backend/9.txt)  
+[Q10. HTTP 프로토콜이란 무엇인가요?](https://github.com/JerryK026/random-interview-defense/blob/main/answer/backend/10.txt)
+[Q11. N+1 문제란 무엇이고 왜 발생하며 JPA에서는 어떻게 해결할 수 있을까요?](https://github.com/JerryK026/random-interview-defense/blob/main/answer/backend/11.txt)
 
 ### 프론트엔드
-아직 등록된 질문이 없습니다!
-
+[Q1. 실행 컨텍스트에 대해 설명해 주세요](https://github.com/JerryK026/random-interview-defense/blob/main/answer/frontend/1.txt)
+[Q2. 호이스팅에 대해 설명해 주세요](https://github.com/JerryK026/random-interview-defense/blob/main/answer/frontend/2.txt)
+[Q3. JS에서 this에 대해 설명해 주세요](https://github.com/JerryK026/random-interview-defense/blob/main/answer/frontend/3.txt)
+[Q4. CSR과 SSR의 차이는 무엇인가요?](https://github.com/JerryK026/random-interview-defense/blob/main/answer/frontend/4.txt)
+[Q5. 이벤트 루프와 태스크 큐에 대해 설명해 주세요](https://github.com/JerryK026/random-interview-defense/blob/main/answer/frontend/5.txt)
+[Q6. CORS가 무엇인지 말씀해 주세요](https://github.com/JerryK026/random-interview-defense/blob/main/answer/frontend/6.txt)
+[Q7. 브라우저 렌더링 과정에 대해 설명해 주세요](https://github.com/JerryK026/random-interview-defense/blob/main/answer/frontend/7.txt)
 
 
 ## 패치 노트 with 개발일지
