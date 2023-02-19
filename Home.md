@@ -30,6 +30,6 @@
 
 
 ## 패치 노트 with 개발일지
-[쉘에서 파이썬으로](https://medium.com/@kskyung0624/%EB%9E%9C%EB%A9%B4%EB%94%94-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80-%EC%89%98%EC%97%90%EC%84%9C-%ED%8C%8C%EC%9D%B4%EC%8D%AC%EC%9C%BC%EB%A1%9C-bcb61cffa29)
+[쉘에서 파이썬으로](https://medium.com/@kskyung0624/%EB%9E%9C%EB%A9%B4%EB%94%94-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80-%EC%89%98%EC%97%90%EC%84%9C-%ED%8C%8C%EC%9D%B4%EC%8D%AC%EC%9C%BC%EB%A1%9C-bcb61cffa29)  
 [0.1.0 (beta)](https://github.com/JerryK026/random-interview-defense/wiki/0.1.0(beta)-%ED%8C%A8%EC%B9%98-%EB%85%B8%ED%8A%B8)  
 [0.0.1 (beta)](https://github.com/JerryK026/random-interview-defense/wiki/0.0.1(beta)-%ED%8C%A8%EC%B9%98-%EB%85%B8%ED%8A%B8)
